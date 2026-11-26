@@ -1,0 +1,13 @@
+https://www.digikey.com/en/products/detail/u-blox/EVA-M8M-0/6150664
+GNSS rcvr
+
+FPGA?
+MAX 10? Maybe too big/expensive, also BGA is hard
+Lattice makes good stuff
+Microchip IGLOO series maybe since it has integrated flash
+BGA fanout will be hard tho because its hard
+FPGA might be way too difficult
+Maybe RP2350 is the way to go
+
+Shift register:
+https://www.digikey.com/en/products/detail/nexperia-usa-inc/74HC595BQ-115/1022994?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EwYKohApIGHAWJlKVMLQoB2EIWoaKADiasOkbnyGiJ4OIYTQ5aLHkIlI5GYxsBaAEyy8nwArsru5ACsTL4OyFAhYaoQ3jYBHiDYABb8qGwABLy4wvzYbLi80UA
