@@ -11,3 +11,15 @@ Maybe RP2350 is the way to go
 
 Shift register:
 https://www.digikey.com/en/products/detail/nexperia-usa-inc/74HC595BQ-115/1022994?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EwYKohApIGHAWJlKVMLQoB2EIWoaKADiasOkbnyGiJ4OIYTQ5aLHkIlI5GYxsBaAEyy8nwArsru5ACsTL4OyFAhYaoQ3jYBHiDYABb8qGwABLy4wvzYbLi80UA
+
+Battery charger chip:
+BQ25170JDSGR
+3.3V LDO:
+NCP186BMX330TAG
+Have one on each board segment and pass battery voltage between
+
+LF rcvr for radio time?
+https://www.mas-oy.com/wp-content/uploads/2025/07/DA6180D_003.pdf
+This chip is hard to get probably not
+
+Add buffers per segment to redrive clock/reset lines
