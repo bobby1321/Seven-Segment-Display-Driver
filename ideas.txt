@@ -22,4 +22,11 @@ LF rcvr for radio time?
 https://www.mas-oy.com/wp-content/uploads/2025/07/DA6180D_003.pdf
 This chip is hard to get probably not
 
-Add buffers per segment to redrive clock/reset lines
+Add high speed buffers per segment to redrive clock/reset lines
+
+I have like 10 of these: https://www.adafruit.com/product/5678
+They work well with the RP235X and we can add them for extra flash since I already have them
+
+Also we should look into RF shielding huts for clout
+
+Going to add an RTC crystal to the GPS chip since it supports one and by tying it to the battery and bypassing the main LDO, it can keep the time using the Vbackup rail
