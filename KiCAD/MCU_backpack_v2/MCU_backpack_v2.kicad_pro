@@ -76,7 +76,52 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|1594563|3859963|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042|59e06437-b706-4bba-8d7b-b38f24d24d51",
+          ""
+        ],
+        [
+          "clearance|1594563|4360089|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042|a47e6091-e357-439c-a04c-4b803caa9b52",
+          ""
+        ],
+        [
+          "clearance|1746964|2899100|2d1d1443-da01-48dd-b13a-8bfc097e0875|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042",
+          ""
+        ],
+        [
+          "clearance|1746964|3359837|190771db-51d5-4994-b20e-acf471152155|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042",
+          ""
+        ],
+        [
+          "clearance|603963|3359837|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042|9ddfab94-5016-41b6-95f3-159b31096451",
+          ""
+        ],
+        [
+          "clearance|603963|3859963|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042|976e0e9e-e1e4-4e00-baa7-54f7af3b81ea",
+          ""
+        ],
+        [
+          "clearance|603963|4360089|3157f17e-b02a-4bc9-b0e7-c5cd3ec8d042|65fda0ff-9a94-4f67-b096-20b3921c2393",
+          ""
+        ],
+        [
+          "hole_clearance|-1520000|6780000|09a4215f-3510-4b3b-8820-f3ecfc4455a2|cbca54f4-15c2-4783-93d4-b3c50d9e6d21",
+          ""
+        ],
+        [
+          "hole_clearance|-1720000|6780000|0e54a2c5-d6e4-4e46-a59d-774335ffea28|cbca54f4-15c2-4783-93d4-b3c50d9e6d21",
+          ""
+        ],
+        [
+          "hole_clearance|-7120000|6780000|f0122518-d478-452d-97f9-a0164d5534d6|e8db0309-ae78-4d52-8686-6cca388a44d9",
+          ""
+        ],
+        [
+          "hole_clearance|-7320000|6780000|fc29a4e5-5ede-42f3-ae6d-7880f5b00139|e8db0309-ae78-4d52-8686-6cca388a44d9",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -557,7 +602,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
